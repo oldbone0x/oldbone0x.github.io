@@ -1,8 +1,8 @@
 {
     "version": "https://jsonfeed.org/version/1",
-    "title": "RealTech Lab",
+    "title": "老骨头工作站",
     "home_page_url": "https://www.real-tech.online/blog/",
-    "description": "RealTech Lab Blog",
+    "description": "老骨头工作站 Blog",
     "items": [
         {
             "id": "https://www.real-tech.online/blog/simple-products-independent-stores/",
